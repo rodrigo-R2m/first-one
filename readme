@@ -1,0 +1,81 @@
+# 🔢 Python Multiplication Table (CLI)
+
+A simple **Python command-line program** that generates a multiplication table for a number entered by the user.
+
+## 📌 Project Description
+
+This project is a basic Python script that runs in the **command prompt (CLI)** and calculates the **multiplication table from 1 to 10** for any number provided by the user.
+
+It is a beginner-friendly project designed to practice:
+
+* Python syntax
+* User input
+* Mathematical operations
+* Loops
+
+## 🛠️ Technologies
+
+* **Python 3**
+* Command Line Interface (CLI)
+
+## ▶️ How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/rodrigo-r2m/python-multiplication-table.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd python-multiplication-table
+```
+
+3. Run the script:
+
+```bash
+python multiplication_table.py
+```
+
+## 💻 Example Output
+
+```
+Enter a number: 5
+
+Multiplication Table of 5
+
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+5 x 6 = 30
+5 x 7 = 35
+5 x 8 = 40
+5 x 9 = 45
+5 x 10 = 50
+```
+
+## 📚 Learning Goals
+
+This project helps beginners practice:
+
+* Python `input()` function
+* `for` loops
+* Basic arithmetic operations
+* Command line programs
+
+## 👨‍💻 Author
+
+**Rodrigo R2M**
+
+GitHub: https://github.com/rodrigo-r2m
+
+## 📄 License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+⭐ If you like this project, feel free to give it a star on GitHub!
